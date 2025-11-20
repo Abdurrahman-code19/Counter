@@ -17,3 +17,7 @@ function reset() {
     count = 0;
     c1.innerText = count;
 }
+
+function save() {
+    alert("Count saved: " + count);
+}

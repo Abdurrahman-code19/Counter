@@ -67,6 +67,7 @@ button {
     width: 200px;
     margin-bottom: 5px;
     border-radius: 5px;
+    cursor: pointer;
 }
 
 
@@ -81,9 +82,9 @@ button {
 }
 
 #resetBtn {
-    background-color: darkgreen;
+    background-color: darkorange;
 }
 
 #saveBtn {
-    background-color: darkorange;
+    background-color: darkgreen;
 }
